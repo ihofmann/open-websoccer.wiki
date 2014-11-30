@@ -57,6 +57,7 @@ Following folders require write permissions:
 One you uploaded the application files completely, you can start the installation script by calling the site:
 
 _http://www.websoccer-sim.com/websoccer/install/_
+
 (replace www.websoccer-sim.com with your own domain.)
 
 Just follow the instructions on your screen.
